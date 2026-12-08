@@ -1,0 +1,20 @@
+# Terraform local state and binaries
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.zip
+
+# Local test payloads and outputs
+payload_*.json
+out_*.json
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
